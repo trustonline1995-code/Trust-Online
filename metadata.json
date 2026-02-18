@@ -1,0 +1,7 @@
+{
+  "name": "Tushar Online - Smart Infrastructure Suite",
+  "description": "A comprehensive ISP management dashboard for network operations, customer billing, and AI-driven infrastructure optimization.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
